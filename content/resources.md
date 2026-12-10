@@ -9,26 +9,24 @@ layout: 'infopage'
 
 Make sure to sign up for the club on SLI (that’s how we report numbers), and join us on Discord (that’s where all the fun happens). If you play CTF, please join our CTFTime Team!
 
-
 - Main Website: [https://www.osusec.org/](https://www.osusec.org/)
-- Club Constitution: [https://www.osusec.org/club-constitution/](https://www.osusec.org/club-constitution/)
-- Discord: [https://discord.gg/2hNARuy](https://discord.gg/2hNARuy)
-- CTFTime: [https://ctftime.org/team/12858](https://ctftime.org/team/12858)
+- DAMSEC Discord: [https://discord.gg/SZwB5SKAY2](https://discord.gg/SZwB5SKAY2)
 - SLI Signup: [https://apps.ideal-logic.com/osusli?key=F3T9-25VWY_5878-CZ4R_bc14da8b](https://apps.ideal-logic.com/osusli?key=F3T9-25VWY_5878-CZ4R_bc14da8b)
 - Discord Bot Walkthrough: See Below
+- Club Constitution: [https://www.osusec.org/club-constitution/](https://www.osusec.org/club-constitution/)
 
 **Introductory CTF Material**
 
 Interested in getting into Capture The Flag? Check these out!
 Also join the @CTF role on Discord to participate in CTF with us!
 
-
-- OSUSEC CTF League: Weekly internal coached CTF: [https://www.osusec.org/ctf-league/](https://www.osusec.org/ctf-league/)
+- OSUSEC CTF League: [https://www.osusec.org/ctf-league/](https://www.osusec.org/ctf-league/)
+- CTF League Discord: [https://discord.gg/QjYKfv7](https://discord.gg/QjYKfv7)
     - To join, see #announcements or message an officer on Discord.
-- CTF101: [https://ctf101.org/](https://ctf101.org/)
+- CTFTime: [https://ctftime.org/team/12858](https://ctftime.org/team/12858)
 - TrailOfBits CTF Field Guide: [https://trailofbits.github.io/ctf/](https://trailofbits.github.io/ctf/)
 - CS499: Cyber Attacks And Defense (taught by our awesome advisor, Dr. Jang, check out the Lectures at this link): [https://cand.unexploitable.systems/cal.html](https://cand.unexploitable.systems/cal.html)
-- PicoCTF Primer: [https://primer.picoctf.com/](https://primer.picoctf.com/)
+- PicoCTF Primer: [https://primer.picoctf.org/](https://primer.picoctf.org/)
 - pwn.college: [https://pwn.college/](https://pwn.college/)
 - Intro to Binary Exploitation (“Nightmare”): [https://guyinatuxedo.github.io/](https://guyinatuxedo.github.io/)
 
@@ -36,7 +34,6 @@ Also join the @CTF role on Discord to participate in CTF with us!
 
 Not all tools will be needed to do most challenges.
 
-- OSUSEC CTF VM Setup (requires gitlab permissions, see #info on discord): [https://gitlab.com/osusec/ctf-team/setup](https://gitlab.com/osusec/ctf-team/setup)
 - Flare VM (Windows [Malware] Reversing): [https://github.com/fireeye/flare-vm](https://github.com/fireeye/flare-vm)
 - Burp Suite (Web/Network Analysis): [https://portswigger.net/burp/communitydownload](https://portswigger.net/burp/communitydownload)
 - Cyber Chef: [https://gchq.github.io/CyberChef/](https://gchq.github.io/CyberChef/)
@@ -44,35 +41,27 @@ Not all tools will be needed to do most challenges.
 - IDA FreeWare: [https://www.hex-rays.com/products/ida/support/download_freeware/](https://www.hex-rays.com/products/ida/support/download_freeware/)
 - Binary Ninja Cloud / Demo: [https://binary.ninja/demo/](https://binary.ninja/demo/)
 - NSA Ghidra: [https://ghidra-sre.org/](https://ghidra-sre.org/)
-- Installing Ghidra on Windows 10: [https://gitlab.com/osusec/resources/-/blob/master/ghidra-windows-10.md](https://gitlab.com/osusec/resources/-/blob/master/ghidra-windows-10.md)
 - Zardus’ CTF Tools: [https://github.com/zardus/ctf-tools](https://github.com/zardus/ctf-tools)
 - Pwndbg: [https://github.com/pwndbg/pwndbg](https://github.com/pwndbg/pwndbg)
-- Installing Autopsy on Debian Based Linux: [https://gitlab.com/osusec/resources/-/blob/master/autopsy-linux.md](https://gitlab.com/osusec/resources/-/blob/master/autopsy-linux.md)
-- Building John The Ripper on Linux: [https://gitlab.com/osusec/resources/-/blob/master/john-linux.md](https://gitlab.com/osusec/resources/-/blob/master/john-linux.md)
+- Installing Autopsy on Debian Based Linux: [https://github.com/sleuthkit/autopsy/blob/develop/Running_Linux_OSX.md](https://github.com/sleuthkit/autopsy/blob/develop/Running_Linux_OSX.md)
+- Building John The Ripper on Linux: [https://labex.io/tutorials/kali-install-john-the-ripper-on-linux-594195](https://labex.io/tutorials/kali-install-john-the-ripper-on-linux-594195)
 
 **CTF / pwn & Reversing Materials**
 
 References and cool sites related to CTF.
 
-- OSUSEC CTF Practice Range: [https://ctf.osusec.org/](https://ctf.osusec.org/)
 - References
     - Intel x86 Assembly Cheat Sheet: [http://www.jegerlehner.ch/intel/IntelCodeTable.pdf](http://www.jegerlehner.ch/intel/IntelCodeTable.pdf)
     - Yale x86 Assembly Guide: [http://flint.cs.yale.edu/cs421/papers/x86-asm/asm.html](http://flint.cs.yale.edu/cs421/papers/x86-asm/asm.html)
     - Wikibooks x86 Reference: [https://en.wikibooks.org/wiki/X86_Assembly](https://en.wikibooks.org/wiki/X86_Assembly)
 - Tool Tutorials
     - IDA Tutorial: [https://docs.google.com/presentation/d/1hjS17xuQy3TXWGvnDxQHi0oSoadHruOOrJtmlPW1GT8/edit?usp=sharing](https://docs.google.com/presentation/d/1hjS17xuQy3TXWGvnDxQHi0oSoadHruOOrJtmlPW1GT8/edit?usp=sharing)
-- Challenge Archives
-    - CSAW Past Challenges: [https://365.csaw.io/](https://365.csaw.io/)
-    - ShellStorm Archive: [http://shell-storm.org/repo/CTF/](http://shell-storm.org/repo/CTF/)
-    - capture.thefl.ag Archive: [https://captf.com/](https://captf.com/)
 - Pwndebug Tutorial: [https://desc0n0cid0.blogspot.com/2016/09/stack-based-buffer-overflow.html](https://desc0n0cid0.blogspot.com/2016/09/stack-based-buffer-overflow.html)
 - Linux Reversing for Beginners: [https://osandamalith.com/2019/02/11/linux-reverse-engineering-ctfs-for-beginners/](https://osandamalith.com/2019/02/11/linux-reverse-engineering-ctfs-for-beginners/)
 - OSUSEC Fall 2018 Slides “CS271 for Pwning”: [https://docs.google.com/presentation/d/1Ys0tQNGGLpcJlUu3Zkp9V5IyZXo8Cfl7DPv_HWl1xFs/edit?usp=sharing](https://docs.google.com/presentation/d/1Ys0tQNGGLpcJlUu3Zkp9V5IyZXo8Cfl7DPv_HWl1xFs/edit?usp=sharing)
 - Triton Dinamic Binary Analysis: [https://triton.quarkslab.com/](https://triton.quarkslab.com/)
-- All of CS499 CAND’s References: [https://cand.unexploitable.systems/ref.html](https://cand.unexploitable.systems/ref.html)
 - CTF Libraries, Frameworks, Resources, Software, Tutorials: [https://github.com/apsdehal/awesome-ctf](https://github.com/apsdehal/awesome-ctf)
 - Zardus’ CTF Tools: [https://github.com/zardus/ctf-tools](https://github.com/zardus/ctf-tools)
-- OSUSEC CTF Practice Range [https://ctf.osusec.org/](https://ctf.osusec.org/)
 - BlackHoodie X86-64 Reversing (and more): [https://www.youtube.com/channel/UCzOFMTa9idgoZ9b7wWHjLUQ](https://www.youtube.com/channel/UCzOFMTa9idgoZ9b7wWHjLUQ)
 - ROP Emporium: [https://ropemporium.com/](https://ropemporium.com/)
 
@@ -80,7 +69,6 @@ References and cool sites related to CTF.
 
 Advanced pwn Challenge Materials.
 
-- LibC DB (may be down): [http://libcdb.com/](http://libcdb.com/)
 - GOT and PLT for Pwning [https://systemoverlord.com/2017/03/19/got-and-plt-for-pwning.html](https://systemoverlord.com/2017/03/19/got-and-plt-for-pwning.html)
 - Heap Security Checks: [https://heap-exploitation.dhavalkapil.com/diving_into_glibc_heap/security_checks.html](https://heap-exploitation.dhavalkapil.com/diving_into_glibc_heap/security_checks.html)
 - Best Heap Diagram Ever: [https://raw.githubusercontent.com/cloudburst/libheap/master/heap.png](https://raw.githubusercontent.com/cloudburst/libheap/master/heap.png)
@@ -93,21 +81,23 @@ Advanced pwn Challenge Materials.
 
 Reference material and learning resources about OSINT practices
 
-- OSINT Curious Project: [https://osintcurio.us/](https://osintcurio.us/) or [https://twitter.com/OsintCurious](https://twitter.com/OsintCurious)
+- OSINT Curious Project (Project is closed, but website is open for archive): [https://osintcurio.us/](https://osintcurio.us/) or [https://twitter.com/OsintCurious](https://twitter.com/OsintCurious)
 - OSINT Framework Tool Listing: [https://osintframework.com/](https://osintframework.com/)
 - Another OSINT Tool Collection: [https://cipher387.github.io/osint_stuff_tool_collection](https://cipher387.github.io/osint_stuff_tool_collection)
 - OSINT Quizzes and News: [https://twitter.com/Sector035](https://twitter.com/Sector035)
 - OhShINT GitBook: [https://ohshint.gitbook.io/oh-shint-its-a-blog/](https://ohshint.gitbook.io/oh-shint-its-a-blog/)
+- myipscan WHOIS Lookup: [https://myipscan.net/tools/whois-lookup](https://myipscan.net/tools/whois-lookup)
+- Whois WHOIS Lookup: [https://www.whois.com/whois](https://www.whois.com/whois)
 
 **Malware / Forensics / Threat Intel**
 
 Materials relating to …. well… malware reversing, forensics, threat intelligence and such things.
 
-- Quick bits on Forensics Challenges: [https://bitvijays.github.io/LFC-Forensics.html](https://bitvijays.github.io/LFC-Forensics.html)
+- Quick bits on Forensics Challenges: [https://bitvijays.github.io/Series_Capture_The_Flag/LFC-Forensics.html](https://bitvijays.github.io/Series_Capture_The_Flag/LFC-Forensics.html)
 - Flare VM: [https://github.com/fireeye/flare-vm](https://github.com/fireeye/flare-vm)
 - Cisco Talos PyreBox: [https://github.com/Cisco-Talos/pyrebox](https://github.com/Cisco-Talos/pyrebox)
 - See bot documentation below about using the `!malware` bot command, and getting access to the #malware channel for discussions of real world exploits and malware.
-- MITRE’s Adversarial Tactics, Techniques, and Common Knowledge (ATT&CK™): [http://attack.mitre.org/wiki/Main_Page](http://attack.mitre.org/wiki/Main_Page)
+- MITRE’s Adversarial Tactics, Techniques, and Common Knowledge (ATT&CK™): [http://attack.mitre.org](http://attack.mitre.org)
 
 **CDC Materials**
 
