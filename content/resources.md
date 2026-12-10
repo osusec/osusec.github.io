@@ -122,7 +122,6 @@ Resources pertaining to Cryptography
 Web Security Resources
 
 - OWASP Top 10: [https://www.owasp.org/index.php/Top_10-2017_Top_10](https://www.owasp.org/index.php/Top_10-2017_Top_10)
-- OWASP New 2020: [https://portswigger.net/polls/top-10-web-hacking-techniques-2020](https://portswigger.net/polls/top-10-web-hacking-techniques-2020)
 - Burp Suite (Web/Network Analysis): [https://portswigger.net/burp/communitydownload](https://portswigger.net/burp/communitydownload)
 - Web Security Learning from PortSwigger: [https://portswigger.net/web-security](https://portswigger.net/web-security)
 - Google Gruyère Web App Exploit and Defense: [https://google-gruyere.appspot.com](https://google-gruyere.appspot.com)
